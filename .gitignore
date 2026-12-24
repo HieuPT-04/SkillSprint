@@ -1,0 +1,41 @@
+# Build outputs & dependencies
+node_modules/
+.npm-cache/
+target/
+dist/
+build/
+coverage/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Database backups & local dumps
+backups/
+*.dump
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local AI agent configuration & scratch docs
+AGENTS.md
+.AGENTS.md
+CLAUDE.md
+TASKS.md
+SYSTEM_CONTEXT.md
+.agents/
+.claude/
+
+# Optional local artifacts
+*.postman_collection.json
